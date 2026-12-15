@@ -59,3 +59,10 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:20px;pa
 .header .header-logo{width:112px;height:54px;min-width:112px;max-width:112px;flex:0 0 112px;padding:0;margin:0;overflow:hidden;display:flex;align-items:center;justify-content:flex-start}
 .header .header-logo img{display:block;width:100%;height:100%;max-width:112px;max-height:54px;object-fit:contain;object-position:left center;border:0;border-radius:0;box-shadow:none}
 @media(max-width:680px){.header{min-height:72px}.header .header-logo{width:92px;height:46px;min-width:92px;max-width:92px;flex-basis:92px}.header .header-logo img{max-width:92px;max-height:46px}}
+
+/* Marca no cabeçalho: símbolo circular e nome ao lado */
+.header .header-logo{width:205px;height:58px;min-width:205px;max-width:205px;flex:0 0 205px;display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:10px;overflow:visible}
+.header .header-logo img{width:48px;height:48px;min-width:48px;max-width:48px;max-height:48px;object-fit:cover;object-position:center;border-radius:50%;border:2px solid #f1b1c7;box-shadow:0 3px 10px rgba(88,48,68,.15)}
+.header .header-logo .header-logo-name{display:flex;flex-direction:column;gap:3px;color:var(--brown);font:900 17px/.95 'Outfit',sans-serif;letter-spacing:-.35px;white-space:nowrap}
+.header .header-logo .header-logo-name small{font:800 7px/1.2 'DM Sans',sans-serif;letter-spacing:1.25px;color:var(--muted)}
+@media(max-width:680px){.header .header-logo{width:150px;height:50px;min-width:150px;max-width:150px;flex-basis:150px;gap:7px}.header .header-logo img{width:40px;height:40px;min-width:40px;max-width:40px;max-height:40px}.header .header-logo .header-logo-name{font-size:14px}.header .header-logo .header-logo-name small{font-size:6px;letter-spacing:.8px}}
