@@ -1,0 +1,1 @@
+window.SITE_CONFIG={nome:"Do Donuts - Montese",whatsappNumber:"5585992302133",whatsappExibicao:"(85) 99230-2133",mensagemPadrao:"Olá! Vim pelo site da Do Donuts e gostaria de fazer um pedido.",instagramUrl:"https://www.instagram.com/do_donuts_/",endereco:"Rua Sátiro Dias, 137 A, Montese, Fortaleza - CE",mapsUrl:"https://maps.app.goo.gl/wZtPwNsw1Wy2rCvw6",ifoodUrl:""};
