@@ -10,3 +10,37 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:20px;pa
 @media(max-width:900px){.header{padding-inline:24px;gap:20px}.hero{min-height:620px}.hero-stamp{right:3%;bottom:4%}.order-section{grid-template-columns:1fr;gap:32px}.location-section{gap:35px}.product img{height:230px}}
 @media(max-width:680px){html{scroll-padding-top:116px}.header{height:auto;min-height:72px;padding:12px 17px;gap:10px;flex-wrap:wrap}.wordmark{font-size:21px}.header-cta{margin-left:auto;padding:11px 13px;font-size:9px}.header nav{order:3;width:100%;justify-content:space-between;gap:8px;padding:6px 0 1px}.header nav a{font-size:9px;letter-spacing:.5px}.hero{min-height:630px}.hero-backdrop{background-position:55% center}.hero-content{padding:45px 0 65px}.hero-logo{width:132px;height:132px;margin-bottom:20px}.hero h1{font-size:clamp(54px,15vw,76px);letter-spacing:-2.8px}.hero p{font-size:13px}.hero-stamp{width:68px;height:68px;font-size:8px;right:14px;bottom:13px}.desktop-only{display:none}.section{padding:72px 21px}.section-heading{display:block;margin-bottom:30px}.section-heading h2,.order-intro h2,.location-copy h2{font-size:51px}.section-heading>p{margin-top:17px}.products{grid-template-columns:1fr;max-width:430px;gap:19px}.product img{height:290px}.product-body{padding:21px}.order-section{gap:30px}.step{grid-template-columns:48px 1fr 24px;padding:16px 13px;gap:11px}.step-number{font-size:30px}.step h3{font-size:18px}.step p{font-size:10px}.location-section{grid-template-columns:1fr;gap:32px}.map-frame,.map-frame iframe{min-height:360px}.delivery-note{margin-top:20px}footer{flex-wrap:wrap;justify-content:center;text-align:center;padding:24px 18px}footer>span{order:3;width:100%}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* Movimento e identidade */
+.hero-backdrop{animation:hero-drift 22s ease-in-out infinite alternate}
+.hero-logo{animation:logo-enter .9s cubic-bezier(.2,.8,.2,1) both,logo-float 4.5s ease-in-out 1s infinite}
+.hero-kicker{animation:fade-up .7s .12s both}
+.hero h1{animation:fade-up .8s .22s both}
+.hero p{animation:fade-up .8s .34s both}
+.hero-button{position:relative;isolation:isolate;overflow:hidden;animation:fade-up .8s .46s both,button-pulse 2.4s 1.5s infinite}
+.hero-button::before{content:"";position:absolute;z-index:-1;top:-60%;left:-45%;width:35%;height:220%;background:rgba(255,255,255,.58);transform:rotate(25deg);animation:button-shine 3.4s 2s infinite}
+.hero-button:hover{transform:translateY(-4px) scale(1.045);box-shadow:0 12px 28px rgba(239,140,165,.38),5px 5px 0 rgba(239,140,165,.9)}
+.hero-stamp{animation:stamp-turn 18s linear infinite}
+.product:hover img{transform:scale(1.055)}
+.product img{transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.step{transition:transform .3s,box-shadow .3s}
+.step:hover{transform:translateX(8px);box-shadow:0 12px 30px rgba(67,43,37,.1)}
+.contact-button,.map-link{transition:transform .25s,color .25s,border-color .25s}
+.footer-brand{align-items:center;gap:7px}
+.footer-brand img{width:48px;height:48px;object-fit:cover;border-radius:50%;border:2px solid rgba(255,255,255,.8);transition:transform .35s}
+.footer-brand:hover img{transform:rotate(-12deg) scale(1.08)}
+.footer-brand span{font:900 15px 'Outfit',sans-serif;letter-spacing:1px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+.reveal.is-visible{opacity:1;transform:translateY(0)}
+.products .product:nth-child(2){transition-delay:.1s}
+.products .product:nth-child(3){transition-delay:.2s}
+@keyframes fade-up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes logo-enter{from{opacity:0;transform:scale(.72) rotate(-8deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+@keyframes logo-float{0%,100%{translate:0 0}50%{translate:0 -9px}}
+@keyframes hero-drift{from{transform:scale(1.015)}to{transform:scale(1.09)}}
+@keyframes button-pulse{0%,100%{box-shadow:5px 5px 0 rgba(239,140,165,.9),0 0 0 0 rgba(255,214,107,.25)}50%{box-shadow:5px 5px 0 rgba(239,140,165,.9),0 0 0 12px rgba(255,214,107,0)}}
+@keyframes button-shine{0%,65%{left:-45%}100%{left:135%}}
+@keyframes stamp-turn{to{rotate:371deg}}
+@media(max-width:680px){.footer-brand img{width:42px;height:42px}}
+@media(prefers-reduced-motion:reduce){.hero-backdrop,.hero-logo,.hero-kicker,.hero h1,.hero p,.hero-button,.hero-stamp,.hero-button::before{animation:none!important}.reveal{opacity:1;transform:none;transition:none}}
