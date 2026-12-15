@@ -66,3 +66,64 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:20px;pa
 .header .header-logo .header-logo-name{display:flex;flex-direction:column;gap:3px;color:var(--brown);font:900 17px/.95 'Outfit',sans-serif;letter-spacing:-.35px;white-space:nowrap}
 .header .header-logo .header-logo-name small{font:800 7px/1.2 'DM Sans',sans-serif;letter-spacing:1.25px;color:var(--muted)}
 @media(max-width:680px){.header .header-logo{width:150px;height:50px;min-width:150px;max-width:150px;flex-basis:150px;gap:7px}.header .header-logo img{width:40px;height:40px;min-width:40px;max-width:40px;max-height:40px}.header .header-logo .header-logo-name{font-size:14px}.header .header-logo .header-logo-name small{font-size:6px;letter-spacing:.8px}}
+
+
+/* Navegação mobile: menu sempre dentro da barra superior */
+@media(max-width:680px){
+  .header{
+    height:auto!important;
+    min-height:0;
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto;
+    grid-template-areas:
+      "brand cart"
+      "nav nav";
+    align-items:center;
+    column-gap:10px;
+    row-gap:9px;
+    padding:10px 15px 11px;
+    overflow:visible;
+  }
+  .header .header-logo{
+    grid-area:brand;
+    width:150px;
+    min-width:0;
+    max-width:100%;
+    height:46px;
+    flex:none;
+  }
+  .header .header-logo img{
+    width:40px;
+    height:40px;
+    min-width:40px;
+    max-width:40px;
+    max-height:40px;
+  }
+  .header .header-logo .header-logo-name{font-size:14px}
+  .header nav{
+    grid-area:nav;
+    order:initial;
+    width:100%;
+    min-width:0;
+    margin:0;
+    padding:8px 0 0;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:6px;
+    border-top:1px solid var(--line);
+  }
+  .header nav a{
+    display:block;
+    white-space:nowrap;
+    font-size:clamp(8px,2.45vw,9px);
+    letter-spacing:.35px;
+    line-height:1.4;
+  }
+  .header .header-cta{
+    grid-area:cart;
+    margin:0;
+    white-space:nowrap;
+    justify-self:end;
+  }
+}
