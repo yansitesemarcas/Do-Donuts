@@ -16,7 +16,7 @@
 <header class="header">
   <a class="wordmark" href="#inicio">DO<span>DONUTS</span><small>MONTESE · FORTALEZA</small></a>
   <nav aria-label="Navegação principal"><a href="#cardapio">Cardápio</a><a href="#pedidos">Como pedir</a><a href="#local">Onde estamos</a></nav>
-  <a class="header-cta" href="#cardapio">Ver sabores <span>↗</span></a>
+  <button class="header-cta cart-open" type="button" aria-label="Abrir carrinho">Carrinho <span id="cart-count">0</span></button>
 </header>
 <main>
 <section class="hero" id="inicio">
@@ -56,6 +56,12 @@
   <div class="map-frame"><iframe title="Localização da Do Donuts no Montese" src="https://www.google.com/maps?q=Rua%20S%C3%A1tiro%20Dias%2C%20137%20A%2C%20Montese%2C%20Fortaleza%20CE&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><div class="map-caption"><span>📍</span><div><b>Do Donuts — Montese</b><small>Rua Sátiro Dias, 137 A · Fortaleza - CE</small></div></div></div>
 </section>
 </main>
+<div class="cart-overlay" id="cart-overlay"></div>
+<aside class="cart-drawer" id="cart-drawer" aria-label="Carrinho de compras" aria-hidden="true">
+  <div class="cart-head"><a class="cart-brand" href="#inicio"><img src="Imagem%20do%20ChatGPT%2015%20de%20dez.%20de%202026,%2018_55_12.webp" alt="Do Donuts"><span>DO DONUTS<small>SEU PEDIDO</small></span></a><button class="cart-close" type="button" aria-label="Fechar carrinho">×</button></div>
+  <div class="cart-content"><h2>Seu carrinho</h2><p class="cart-subtitle">Confira seus donuts antes de enviar.</p><div id="cart-items" class="cart-items"><p class="cart-empty">Seu carrinho está vazio. Escolha seu sabor favorito!</p></div><div class="cart-total"><span>Total</span><strong id="cart-total">R$ 0,00</strong></div>
+  <form id="checkout-form" class="checkout-form"><h3>Seus dados</h3><label>Nome completo<input name="nome" autocomplete="name" required placeholder="Como podemos te chamar?"></label><label>Telefone<input name="telefone" type="tel" autocomplete="tel" required placeholder="(85) 99999-9999"></label><label>Como deseja receber?<select name="entrega" required><option value="Retirada na loja">Retirada na loja</option><option value="Entrega por aplicativo (iFood / Uber Flash / 99 Entrega)">Entrega por aplicativo (iFood / Uber Flash / 99 Entrega)</option></select></label><label>Endereço de entrega<textarea name="endereco" rows="2" placeholder="Preencha se escolheu entrega"></textarea></label><label>Observações<textarea name="observacoes" rows="2" placeholder="Ex.: ponto de referência, detalhes do pedido..."></textarea></label><button class="checkout-button" type="submit">Enviar pedido pelo WhatsApp <span>↗</span></button><small class="checkout-note">O pedido será enviado para confirmação pelo WhatsApp. A disponibilidade e a entrega serão combinadas diretamente com a loja.</small></form></div>
+</aside>
 <footer><a class="footer-brand" href="#inicio"><img src="Imagem%20do%20ChatGPT%2015%20de%20dez.%20de%202026,%2018_55_12.webp" alt="Logo Do Donuts"><span>DO DONUTS</span></a><span>Um dia mais doce começa aqui.</span><small>© <span id="year"></span> Do Donuts - Montese</small></footer>
 <script src="js/config.js"></script><script src="js/products.js"></script><script src="js/app.js"></script>
 <script>
